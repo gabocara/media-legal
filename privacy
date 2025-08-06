@@ -1,0 +1,42 @@
+<!-- privacy.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Política de Privacidad – Mi App TikTok</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
+    h1, h2 { color: #333; }
+    p { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad</h1>
+  <p><strong>Última actualización:</strong> 6 de agosto de 2025</p>
+
+  <h2>1. Información que Recopilamos</h2>
+  <p>Recopilamos únicamente los datos explicitamente autorizados por el usuario a través de TikTok Data Portability API, que pueden incluir publicaciones, perfil, actividad y mensajes directos.</p>
+
+  <h2>2. Uso de la Información</h2>
+  <p>Los datos se utilizan exclusivamente para generar archivos de exportación y voz en off según la petición del usuario. No utilizamos los datos con fines de marketing ni análisis.</p>
+
+  <h2>3. Compartir con Terceros</h2>
+  <p>No vendemos, alquilamos ni compartimos tu información con terceros, salvo que sea requerido por ley o con tu consentimiento expreso.</p>
+
+  <h2>4. Seguridad de los Datos</h2>
+  <p>Implementamos medidas técnicas y organizativas adecuadas para proteger los datos contra acceso no autorizado, alteración o divulgación.</p>
+
+  <h2>5. Retención de Datos</h2>
+  <p>Mantenemos los datos exportados en nuestro servidor hasta que el usuario los descargue, y por un máximo de 30 días, tras lo cual se eliminan de forma permanente.</p>
+
+  <h2>6. Derechos del Usuario</h2>
+  <p>El usuario puede solicitar en cualquier momento acceso, rectificación o eliminación de sus datos contactándonos a <a href="mailto:privacidad@tuapp.com">privacidad@tuapp.com</a>.</p>
+
+  <h2>7. Cambios en la Política</h2>
+  <p>Podemos actualizar esta Política de Privacidad. Publicaremos la versión más reciente con su fecha de actualización en esta página.</p>
+
+  <h2>8. Contacto</h2>
+  <p>Para consultas sobre privacidad, escríbenos a: <a href="mailto:privacidad@tuapp.com">privacidad@tuapp.com</a></p>
+</body>
+</html>
